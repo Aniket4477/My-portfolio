@@ -628,20 +628,27 @@ footer .footer-inner {
 .footer-links {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 20px;
   justify-content: center;
 }
 
 .footer-link {
-  display: flex;
+  display: inline-flex;
   align-items: center;
   gap: 8px;
   font-family: var(--font-sub);
   font-size: 0.82rem;
   font-weight: 600;
+  line-height: 1;
   letter-spacing: 0.05em;
   color: var(--text-muted);
   transition: color var(--dur-fast);
+}
+.footer-link svg {
+  display: block;
+  flex-shrink: 0;
+  transform: translateY(-1.5px);
 }
 .footer-link:hover { color: var(--chakra-orange); }
 
